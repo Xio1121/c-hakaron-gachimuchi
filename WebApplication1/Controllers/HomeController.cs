@@ -8,7 +8,7 @@ namespace WebApplication1.Controllers;
 
 public class HomeController : ApiController
 {
-    [HttpGet] //get - чтение , post  - отправка на сервер 
+    [HttpGet] //get (?)- чтение , post(?)  - отправка на сервер 
     public IActionResult Index()
     {
         return Ok("шалом");
